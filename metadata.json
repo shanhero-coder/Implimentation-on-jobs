@@ -1,0 +1,8 @@
+{
+  "name": "Remix Student Opportunity \u0026 Hackathon Hub",
+  "description": "Self-contained client-side deadline tracker, readiness checklist, and official rulebook hub featuring Byte City — AI Hackathon (RUET CSE Fest 2K27).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
